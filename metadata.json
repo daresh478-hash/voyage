@@ -1,0 +1,6 @@
+{
+  "name": "VOYAGEAI",
+  "description": "Your Entire Journey, One Conversation Away. Multilingual voice-first AI travel planning, smart comparison, real-time budgeting, and MCP-powered booking for India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
